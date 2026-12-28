@@ -4,6 +4,8 @@
 
 Needs Android 6.0 (API 23) and Java or Kotlin 2.1 or newer. It has no dependencies except the Kotlin standard library.
 
+Links: [Guide](https://docs.fingerprintiq.com/guides/mobile-apps) · [Issues](https://github.com/fingerprintiq/fingerprintiq-android/issues)
+
 ## Install
 
 ```kotlin

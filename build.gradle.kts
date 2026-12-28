@@ -17,6 +17,8 @@ android {
         minSdk = 23
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         buildConfigField("String", "SDK_VERSION", "\"$version\"")
+        // The newest Android API we call. Without it, every app would have to compile against our compileSdk.
+        aarMetadata { minCompileSdk = 28 }
     }
 
     buildFeatures {
